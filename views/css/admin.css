@@ -1,0 +1,59 @@
+/* Buhoc · back office (same header and footer as every Buhoc module) */
+.buhoc-admin {
+  --bs-navy: #0d2757;
+  --bs-blue: #1d5b98;
+  --bs-sky: #3f8fd2;
+  --bs-line: #e3e9f2;
+  --bs-soft: #f3f7fc;
+  --bs-muted: #6b7a90;
+  max-width: 1280px;
+  margin: auto;
+  color: var(--bs-navy);
+}
+.buhoc-admin .bs-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 22px 24px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2466a8 0%, #173f7a 55%, #0d2757 100%);
+  color: #fff;
+}
+.buhoc-admin .bs-header img {
+  box-sizing: border-box;
+  width: 80px;
+  height: 80px;
+  padding: 8px;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 10px;
+}
+.buhoc-admin .bs-header h1 { color: #fff; font-size: 28px; margin: 5px 0 8px; font-weight: 700; }
+.buhoc-admin .bs-eyebrow { font-size: 11px; letter-spacing: 2px; color: #d6e8ff; font-weight: bold; }
+.buhoc-admin .bs-shop { margin-left: auto; background: rgba(255, 255, 255, .16); color: #fff; padding: 9px 16px; border-radius: 20px; font-weight: 600; }
+.buhoc-admin .bs-footer { text-align: center; color: var(--bs-muted); padding: 20px; }
+@media (max-width: 767px) {
+  .buhoc-admin .bs-header { padding: 18px; gap: 12px; flex-wrap: wrap; }
+  .buhoc-admin .bs-header h1 { font-size: 24px; }
+  .buhoc-admin .bs-shop { margin-left: 0; max-width: 100%; overflow-wrap: anywhere; }
+}
+
+/* Sizes in product lists */
+.buhoc-admin .bls-card { background: #fff; border: 1px solid var(--bs-line); border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+.buhoc-admin .bls-card h2 { color: var(--bs-navy); font-size: 18px; font-weight: 700; margin: 0 0 14px; }
+.buhoc-admin .bls-row { display: grid; gap: 14px; grid-template-columns: 220px 1fr; margin-bottom: 16px; }
+.buhoc-admin .bls-row > label { font-weight: 600; padding-top: 6px; text-align: right; }
+.buhoc-admin .bls-row small { color: var(--bs-muted); display: block; margin-top: 4px; }
+.buhoc-admin .bls-radio { display: block; font-weight: normal; margin: 0 0 6px; }
+.buhoc-admin .bls-langs { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.buhoc-admin .bls-langs span { color: var(--bs-muted); display: inline-block; font-size: 12px; font-weight: 700; width: 28px; }
+.buhoc-admin .bls-langs input { display: inline-block; width: calc(100% - 34px); }
+.buhoc-admin .bls-code { background: var(--bs-soft); border-radius: 6px; display: inline-block; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; padding: 6px 10px; }
+.buhoc-admin .bls-preview { align-items: center; display: flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 900px) {
+  .buhoc-admin .bls-row { grid-template-columns: 1fr; }
+  .buhoc-admin .bls-row > label { text-align: left; }
+}

@@ -1,0 +1,6 @@
+/* Buhoc Sizes in Product Lists */
+.buhoc-sizes { align-items: center; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin: 6px 0 2px; }
+.buhoc-sizes__label { color: #6b7a90; font-size: 12px; margin-right: 2px; }
+.buhoc-sizes__item { border: 1px solid #d5dbe3; border-radius: 4px; color: #2b2f36; font-size: 12px; line-height: 1.5; min-width: 26px; padding: 0 6px; text-align: center; }
+.buhoc-sizes__item--out { color: #a3acb9; text-decoration: line-through; }
+.buhoc-sizes__more { color: #6b7a90; font-size: 12px; }

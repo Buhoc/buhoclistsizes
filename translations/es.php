@@ -1,0 +1,33 @@
+<?php
+
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{buhoclistsizes}prestashop>buhoclistsizes_4cce2deb99e87dfeb20559d8c526c981'] = 'Buhoc Tallas en el listado';
+$_MODULE['<{buhoclistsizes}prestashop>buhoclistsizes_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'Ajustes guardados.';
+$_MODULE['<{buhoclistsizes}prestashop>buhoclistsizes_82a7e0074de4bd453bf9e145db42ab1b'] = 'Muestra las tallas (u otro grupo de atributos) bajo cada producto en los listados de categoría, búsqueda e inicio, con su stock. Módulo gratuito de Buhoc.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_40b0b4c73da33a4e7f1a7f729e8f022d'] = 'Una talla está disponible cuando alguna de sus combinaciones tiene stock o se puede pedir sin stock.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_0e010c6b3fb88bf4277c880d1657787a'] = 'Grupo de atributos';
+$_MODULE['<{buhoclistsizes}prestashop>configure_55d1b45f18c25f76db8db2dac06610fa'] = 'Automática, bajo el precio (hook displayProductListReviews). Funciona con Classic, Hummingbird y la mayoría de temas.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_52b5bbcba543479607127b74318984a0'] = 'BUHOC · CATÁLOGO';
+$_MODULE['<{buhoclistsizes}prestashop>configure_c658ea834357a283c8198486c30fc045'] = 'Desarrollado por';
+$_MODULE['<{buhoclistsizes}prestashop>configure_0a52730597fb4ffa01fc117d9e71e3a9'] = 'Ejemplo';
+$_MODULE['<{buhoclistsizes}prestashop>configure_8840e48a3c2b71738f5a52d5ae1e084f'] = 'Ocultarlas';
+$_MODULE['<{buhoclistsizes}prestashop>configure_f30de261bf3c4635c97b9b318763a1de'] = 'Solo donde añada este código en la miniatura de producto de mi tema:';
+$_MODULE['<{buhoclistsizes}prestashop>configure_2ccfbf000089c410a5ae4312e0a00837'] = 'Opcional, p. ej. Tallas:';
+$_MODULE['<{buhoclistsizes}prestashop>configure_52f5e0bc3859bc5f5e25130b6c7e8881'] = 'Posición';
+$_MODULE['<{buhoclistsizes}prestashop>configure_c9cc8cce247e49bae79f15173ce97354'] = 'Guardar';
+$_MODULE['<{buhoclistsizes}prestashop>configure_970bb7ea79afeea6139c61030c8cb8b2'] = 'Mostrarlas tachadas';
+$_MODULE['<{buhoclistsizes}prestashop>configure_01e8af1515aad9680640f2a31d821a9b'] = 'Mostrarlas como las demás';
+$_MODULE['<{buhoclistsizes}prestashop>configure_ec53a5fdb2ce73b51716a4209810d190'] = 'Tallas en el listado';
+$_MODULE['<{buhoclistsizes}prestashop>configure_2d2e239fef97391fa642ae594b8c089e'] = 'Tallas por producto';
+$_MODULE['<{buhoclistsizes}prestashop>configure_954cb92316e68d390298a78c71aeb854'] = 'Tallas agotadas';
+$_MODULE['<{buhoclistsizes}prestashop>configure_59165fc0420acb31675fd21a3b3ed7ff'] = 'La gestión de stock está desactivada en esta tienda: todas las tallas se muestran disponibles.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_1f34a9894dab164eecef23cdcde209c3'] = 'Texto antes de las tallas';
+$_MODULE['<{buhoclistsizes}prestashop>configure_84b88c3a032618006179b00cc0cef9ad'] = 'La miniatura suele ser templates/catalog/_partials/miniatures/product.tpl. Edítala en un tema hijo para que las actualizaciones no la borren.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_9bbbe8e74b8543fc23adae29e4fe2ccf'] = 'El resto se muestra como «+3». 0 = todas.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_bec06ca0dab8500a69ab423c681b01ce'] = 'Normalmente «Talla». El tema ya muestra el grupo de color, así que elige otro.';
+$_MODULE['<{buhoclistsizes}prestashop>configure_02c8a455a8d6cbb5afd36b060b44a697'] = 'Qué mostrar';
+$_MODULE['<{buhoclistsizes}prestashop>configure_01d4dc82bd4945f601126ba5e78eb7b2'] = 'Dónde mostrarlo';
+$_MODULE['<{buhoclistsizes}prestashop>configure_296cc9a02b167493f6ff885c48ca71ff'] = 'color';
+$_MODULE['<{buhoclistsizes}prestashop>configure_49dc4b90b95e67620dc0ef31e36ce227'] = '— Ninguno (módulo apagado) —';
+$_MODULE['<{buhoclistsizes}prestashop>list-sizes_b55197a49e8c4cd8c314bc2aa39d6feb'] = 'Agotada';

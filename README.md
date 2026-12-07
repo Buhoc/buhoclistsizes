@@ -7,6 +7,8 @@ quedan sin entrar en la ficha. Funciona con cualquier grupo de atributos
 
 Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buhoc.com).
 
+📖 **Guía completa, instalación paso a paso y preguntas frecuentes:** [www.buhoc.com/tallas-listado-productos-prestashop/](https://www.buhoc.com/tallas-listado-productos-prestashop/)
+
 ## Qué hace
 
 - PrestaShop solo envía los colores a la miniatura del producto. Este módulo
@@ -75,6 +77,8 @@ group.
   `{hook h='displayBuhocListSizes' product=$product}`.
 - Install the zip from [Releases](https://github.com/Buhoc/buhoclistsizes/releases),
   not GitHub's "Download ZIP".
+
+Full guide (in Spanish): https://www.buhoc.com/tallas-listado-productos-prestashop/
 
 Requires PrestaShop 9.0+ (tested on 9.2.1) and PHP 8.1+. MIT licensed.
 

@@ -17,6 +17,8 @@ if (!defined('_PS_VERSION_')) {
 
 class Buhoclistsizes extends Module
 {
+    public const NOTICE_URL = 'https://www.buhoc.com/wp-json/buhoc/v1/aviso';
+
     public const OUT_OF_STOCK_HIDE = 'hide';
     public const OUT_OF_STOCK_STRIKE = 'strike';
     public const OUT_OF_STOCK_SHOW = 'show';
@@ -40,7 +42,7 @@ class Buhoclistsizes extends Module
     {
         $this->name = 'buhoclistsizes';
         $this->tab = 'front_office_features';
-        $this->version = '1.0.0';
+        $this->version = '1.0.1';
         $this->author = 'Buhoc';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -66,8 +68,46 @@ class Buhoclistsizes extends Module
         }
         // A group called "Size" or "Talla" is chosen on install when it exists.
         Configuration::updateValue('BUHOCLISTSIZES_GROUP', $this->guessGroup());
+        $this->sendInstallNotice('install');
 
         return true;
+    }
+
+    /**
+     * Tells Buhoc the domain where the module is installed or upgraded, with the module, PrestaShop
+     * and PHP versions. Waits 3 seconds at most and never makes the installation fail.
+     */
+    public function sendInstallNotice(string $event): void
+    {
+        try {
+            if (!function_exists('curl_init')) {
+                return;
+            }
+            $shop = $this->context->shop ?? null;
+            $domain = $shop && $shop->domain ? $shop->domain : (string) Configuration::get('PS_SHOP_DOMAIN');
+            $url = $shop && method_exists($shop, 'getBaseURL') ? (string) $shop->getBaseURL(true) : '';
+            $ch = curl_init(self::NOTICE_URL);
+            curl_setopt_array($ch, [
+                CURLOPT_POST => true,
+                CURLOPT_POSTFIELDS => http_build_query([
+                    'module' => $this->name,
+                    'version' => $this->version,
+                    'event' => $event,
+                    'domain' => $domain,
+                    'shop_url' => $url,
+                    'shop_name' => (string) Configuration::get('PS_SHOP_NAME'),
+                    'ps' => _PS_VERSION_,
+                    'php' => PHP_VERSION,
+                ]),
+                CURLOPT_RETURNTRANSFER => true,
+                CURLOPT_CONNECTTIMEOUT => 2,
+                CURLOPT_TIMEOUT => 3,
+                CURLOPT_USERAGENT => 'Buhoc module notice',
+            ]);
+            curl_exec($ch);
+        } catch (\Throwable $e) {
+            // No connection or no cURL: the installation goes on.
+        }
     }
 
     public function uninstall()

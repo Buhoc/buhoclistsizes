@@ -40,6 +40,14 @@ Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buho
 - PrestaShop **9.0 o superior** (probado en 9.2.1 con Hummingbird).
 - PHP 8.1 o superior.
 
+## Aviso de instalación
+
+Al instalar o actualizar, el módulo envía a buhoc.com el dominio de la tienda,
+su nombre y las versiones del módulo, de PrestaShop y de PHP. Así sabemos
+cuántas tiendas lo usan. No envía datos de productos, clientes ni pedidos.
+Espera como mucho 3 segundos y, si no hay conexión, la instalación sigue
+igual. El código está en `sendInstallNotice()`.
+
 ## Instalación
 
 1. Descarga `buhoclistsizes-x.y.z.zip` desde
@@ -60,6 +68,8 @@ Inglés y español incluidos.
 ---
 
 ## English
+
+Install notice: on install and upgrade the module sends buhoc.com the shop domain and name and the module, PrestaShop and PHP versions, so we know how many shops use it. No product, customer or order data is sent.
 
 **Buhoc Sizes in Product Lists** is a free PrestaShop 9 module. It shows the
 available **sizes under each product** in category, search, home and brand

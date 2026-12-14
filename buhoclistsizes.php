@@ -42,7 +42,7 @@ class Buhoclistsizes extends Module
     {
         $this->name = 'buhoclistsizes';
         $this->tab = 'front_office_features';
-        $this->version = '1.0.2';
+        $this->version = '1.0.3';
         $this->author = 'Buhoc';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -119,6 +119,26 @@ class Buhoclistsizes extends Module
         return parent::uninstall();
     }
 
+    /**
+     * Common Buhoc footer: link to buhoc.com and to the PDF guides in docs/.
+     */
+    private function buhocFooter(): array
+    {
+        $guides = [];
+        foreach (['es' => 'Guía (ES)', 'en' => 'Guide (EN)'] as $lang => $label) {
+            if (is_file(_PS_MODULE_DIR_ . $this->name . '/docs/readme_' . $lang . '.pdf')) {
+                $guides[] = ['label' => $label, 'url' => $this->_path . 'docs/readme_' . $lang . '.pdf'];
+            }
+        }
+
+        return [
+            'by' => $this->l('Developed by', 'configure'),
+            'name' => $this->l('Sizes in product lists', 'configure'),
+            'version' => $this->version,
+            'guides' => $guides,
+        ];
+    }
+
     private function guessGroup(): int
     {
         $names = ['size', 'talla', 'taille', 'größe', 'taglia', 'tamanho', 'tamaño'];
@@ -177,6 +197,7 @@ class Buhoclistsizes extends Module
                 'logo' => $this->_path . 'logo.png?v=' . $this->version,
                 'shop' => $this->context->shop->name,
                 'version' => $this->version,
+                'pie' => $this->buhocFooter(),
                 'action' => $this->context->link->getAdminLink('AdminModules', true, [], ['configure' => $this->name]),
                 'messages' => $messages,
                 'groups' => $groups,

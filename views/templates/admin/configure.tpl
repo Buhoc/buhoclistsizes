@@ -74,5 +74,5 @@
     <button type="submit" name="submitBuhoclistsizes" value="1" class="btn btn-primary"><i class="material-icons">save</i> {l s='Save' mod='buhoclistsizes'}</button>
   </form>
 
-  <footer class="bs-footer">{l s='Developed by' mod='buhoclistsizes'} <strong>Buhoc</strong> · {l s='Sizes in product lists' mod='buhoclistsizes'} {$bls.version|escape:'htmlall':'UTF-8'} · <a href="https://www.buhoc.com/" target="_blank" rel="noopener">buhoc.com</a></footer>
+  {include file="./pie-buhoc.tpl" buhoc_pie=$bls.pie}
 </div>

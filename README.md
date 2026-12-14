@@ -7,6 +7,8 @@ quedan sin entrar en la ficha. Funciona con cualquier grupo de atributos
 
 Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buhoc.com).
 
+📄 **Guía en PDF dentro del módulo** (español e inglés): `docs/readme_es.pdf` y `docs/readme_en.pdf`, enlazadas desde el pie de la configuración.
+
 📖 **Guía completa, instalación paso a paso y preguntas frecuentes:** [www.buhoc.com/tallas-listado-productos-prestashop/](https://www.buhoc.com/tallas-listado-productos-prestashop/)
 
 ## Qué hace
@@ -87,6 +89,8 @@ group.
   `{hook h='displayBuhocListSizes' product=$product}`.
 - Install the zip from [Releases](https://github.com/Buhoc/buhoclistsizes/releases),
   not GitHub's "Download ZIP".
+
+PDF guide in English and Spanish inside the module (`docs/readme_en.pdf`), linked from the configuration footer.
 
 Full guide (in Spanish): https://www.buhoc.com/tallas-listado-productos-prestashop/
 
